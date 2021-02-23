@@ -8,4 +8,6 @@ What I found out.
 * The kernel has _some_ of the drivers compiled in
 * There is **alot** of bloat through-out
 * The quality of the software IMHO is very near a college freshman year project with hints of both "cut-n-paste" and "script-kiddy" thrown-in to enhance the over-all flavor.  Basically your "normal", commercial, nearly unmaintainable, security _mostly_ through obscurity, it "works" pile of code.
-* The developers were kind enough to mess with the header encoding of the 
+* Two of the MTD partitions are mounted to provide the ROOT_FS. The "primary" partition is a squashfs AND the developers were kind enough to mess with the squash_fs header encoding(s) to make it incompatable with squash_v_4 tools.  The other partition is a JFFS2 image mounted at /etc/jffs2 containing "some" of the configuration files.
+
+Overall, this is a mixed bag.  
